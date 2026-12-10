@@ -1,5 +1,3 @@
-# jupyter-notebooks
-Personal collection of JupyterLite and Python notebooks, templates, and math scratchpads (scratchpads for symbolic algebra and calculus using Python and SymPy.)
 # Jupyter Notebooks
 
 Browser-ready JupyterLite notebooks and starter templates for symbolic math (SymPy) and Python experimentation.
